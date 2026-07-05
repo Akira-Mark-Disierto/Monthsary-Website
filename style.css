@@ -1,0 +1,528 @@
+/* ======================================
+   Google Font
+====================================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ======================================
+   Body
+====================================== */
+
+body{
+
+    height:100vh;
+    overflow:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+    135deg,
+    #ff9a9e,
+    #fad0c4,
+    #fad0c4,
+    #fbc2eb,
+    #a18cd1
+    );
+
+    background-size:400% 400%;
+
+    animation:bgMove 12s ease infinite;
+
+}
+
+/* ======================================
+   Animated Background
+====================================== */
+
+@keyframes bgMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* ======================================
+   Hero
+====================================== */
+
+.hero{
+
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+
+}
+
+/* ======================================
+   Glass Card
+====================================== */
+
+.glass-card{
+
+    width:420px;
+    max-width:95%;
+
+    padding:45px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.18);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:30px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.25);
+
+    animation:fadeUp 1.3s ease;
+
+}
+
+/* ======================================
+   Profile
+====================================== */
+
+.profile{
+
+    width:170px;
+    height:170px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:6px solid white;
+
+    box-shadow:0 0 35px rgba(255,255,255,.8);
+
+    margin-bottom:25px;
+
+}
+
+/* ======================================
+   Headings
+====================================== */
+
+h1{
+
+    color:white;
+
+    font-size:2.3rem;
+
+    margin-bottom:10px;
+
+}
+
+h2{
+
+    color:white;
+
+    font-weight:400;
+
+    margin-bottom:18px;
+
+}
+
+p{
+
+    color:white;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+/* ======================================
+   Button
+====================================== */
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    padding:16px 40px;
+
+    font-size:17px;
+
+    border-radius:50px;
+
+    color:#ff4d88;
+
+    background:white;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    box-shadow:
+    0 0 25px white,
+    0 0 60px pink;
+
+}
+
+/* ======================================
+   Floating Hearts
+====================================== */
+
+.heart{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    color:white;
+
+    animation:float linear forwards;
+
+    pointer-events:none;
+
+}
+
+@keyframes float{
+
+from{
+
+transform:
+translateY(0)
+rotate(0deg);
+
+opacity:1;
+
+}
+
+to{
+
+transform:
+translateY(-110vh)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* ======================================
+   Fade Animation
+====================================== */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:
+translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+
+/* ======================================
+   Responsive
+====================================== */
+
+@media(max-width:768px){
+
+.glass-card{
+
+padding:30px;
+
+}
+
+.profile{
+
+width:130px;
+height:130px;
+
+}
+
+h1{
+
+font-size:1.8rem;
+
+}
+
+h2{
+
+font-size:1.1rem;
+
+}
+
+p{
+
+font-size:.95rem;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+}
+
+/* ======================================
+   Gallery
+====================================== */
+
+.gallery-card{
+
+max-width:900px;
+
+}
+
+.gallery{
+
+margin-top:30px;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+gap:20px;
+
+}
+
+.gallery img{
+
+width:100%;
+
+height:200px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+cursor:pointer;
+
+transition:.4s;
+
+border:3px solid rgba(255,255,255,.4);
+
+box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+.gallery img:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 25px white;
+
+}
+
+/* ======================================
+   Reasons
+====================================== */
+
+.reasons-card{
+
+max-width:950px;
+
+}
+
+.reasons-grid{
+
+margin-top:35px;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:20px;
+
+}
+
+.reason-card{
+
+padding:20px;
+
+border-radius:20px;
+
+background:rgba(255,255,255,.18);
+
+border:1px solid rgba(255,255,255,.35);
+
+backdrop-filter:blur(10px);
+
+color:white;
+
+font-size:17px;
+
+font-weight:500;
+
+transition:.35s;
+
+box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+.reason-card:hover{
+
+transform:translateY(-8px) scale(1.05);
+
+background:rgba(255,255,255,.3);
+
+box-shadow:0 0 20px white;
+
+}
+
+/* ======================================
+   Final Page
+====================================== */
+
+.final-card{
+
+max-width:700px;
+
+}
+
+.love-title{
+
+font-size:60px;
+
+animation:pulse 2s infinite;
+
+text-shadow:
+0 0 20px white,
+0 0 40px hotpink;
+
+}
+
+.final-message{
+
+font-size:20px;
+
+line-height:2;
+
+margin-top:25px;
+
+}
+
+#hiddenMessage{
+
+margin-top:35px;
+
+font-size:28px;
+
+font-weight:bold;
+
+color:white;
+
+text-shadow:0 0 20px white;
+
+opacity:0;
+
+transition:1s;
+
+}
+
+/* ======================================
+   Stars
+====================================== */
+
+.stars{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+pointer-events:none;
+
+background-image:
+radial-gradient(white 1px, transparent 1px);
+
+background-size:40px 40px;
+
+opacity:.25;
+
+}
+
+/* ======================================
+   Pulse
+====================================== */
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.08);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+.music-btn{
+
+margin-top:25px;
+
+background:white;
+
+color:#ff4d88;
+
+}
+
+.music-btn:hover{
+
+background:#ffe6ef;
+
+}
